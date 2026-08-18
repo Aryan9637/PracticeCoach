@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "707428679528",
+    "project_id": "practicecoach-859e7",
+    "storage_bucket": "practicecoach-859e7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:707428679528:android:18a499ad76c39bf19320dd",
+        "android_client_info": {
+          "package_name": "com.aryan.practicecoach"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxV8X8a1QAa1esLUswUVAunkTibx-C8iE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
