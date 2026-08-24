@@ -1,15 +1,94 @@
+# =========================
+# Android Studio
+# =========================
+
+# Android Studio project files
+.idea/
 *.iml
-.gradle
+
+# Android Studio caches
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/deploymentTargetSelector.xml
+.idea/deviceManager.xml
+.idea/gradle.xml
+.idea/misc.xml
+.idea/runConfigurations.xml
+.idea/vcs.xml
+
+# =========================
+# Gradle
+# =========================
+
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+
+# Local Gradle configuration
 /local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
+
+# Build outputs
+/build/
+*/build/
+
+
+# =========================
+# Android Build
+# =========================
+
+# Generated files
+/app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+
+# =========================
+# APK / AAB files
+# =========================
+
+*.apk
+*.aab
+
+
+# =========================
+# Google Services / Firebase
+# =========================
+
+# Keep this ignored if you don't want Firebase keys uploaded
+google-services.json
+
+
+# =========================
+# OS Files
+# =========================
+
 .DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
-local.properties
+Thumbs.db
+
+
+# =========================
+# Kotlin
+# =========================
+
+*.kotlin_module
+
+
+# =========================
+# Logs
+# =========================
+
+*.log
+
+
+# =========================
+# Temporary Files
+# =========================
+
+*.tmp
+*.temp
+*.swp
