@@ -41,6 +41,8 @@ class PatternBuilderActivity : AppCompatActivity() {
         btnViewPatterns = findViewById(R.id.btnViewPatterns)
         progressBar = findViewById(R.id.progressBar)
 
+        setupBottomNav(NavTab.PATTERNS)
+
         btnSavePattern.setOnClickListener {
             savePattern()
         }

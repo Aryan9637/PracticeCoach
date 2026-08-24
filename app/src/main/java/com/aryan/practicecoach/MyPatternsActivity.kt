@@ -29,6 +29,8 @@ class MyPatternsActivity : AppCompatActivity() {
         listViewPatterns = findViewById(R.id.listViewPatterns)
         tvEmpty = findViewById(R.id.tvEmpty)
 
+        setupBottomNav(NavTab.PATTERNS)
+
         loadPatterns()
     }
 

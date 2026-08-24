@@ -41,6 +41,15 @@
             android:name=".PatternDetailsActivity"
             android:exported="false"/>
 
+        <activity
+            android:name=".LogbookActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false"/>
+        <activity android:name=".AudioPlayerActivity" />
+
     </application>
 
 </manifest>

@@ -1,108 +1,127 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:padding="24dp"
-    tools:context=".PatternBuilderActivity">
+    android:orientation="vertical">
 
-    <TextView
-        android:id="@+id/tvTitle"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Pattern Builder"
-        android:textSize="24sp"
-        android:textStyle="bold"
-        android:layout_marginTop="24dp"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
 
-    <EditText
-        android:id="@+id/etPatternName"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:hint="Pattern Name"
-        android:padding="12dp"
-        android:layout_marginTop="24dp"
-        app:layout_constraintTop_toBottomOf="@id/tvTitle"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="24dp"
+            tools:context=".PatternBuilderActivity">
 
-    <EditText
-        android:id="@+id/etInstrument"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:hint="Instrument (e.g. Guitar)"
-        android:padding="12dp"
-        android:layout_marginTop="14dp"
-        app:layout_constraintTop_toBottomOf="@id/etPatternName"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+            <TextView
+                android:id="@+id/tvTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pattern Builder"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:layout_marginTop="24dp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
 
-    <EditText
-        android:id="@+id/etTechniqueTag"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:hint="Technique (e.g. Alternate Picking)"
-        android:padding="12dp"
-        android:layout_marginTop="14dp"
-        app:layout_constraintTop_toBottomOf="@id/etInstrument"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+            <EditText
+                android:id="@+id/etPatternName"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:hint="Pattern Name"
+                android:padding="12dp"
+                android:layout_marginTop="24dp"
+                app:layout_constraintTop_toBottomOf="@id/tvTitle"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
 
-    <EditText
-        android:id="@+id/etTempo"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:hint="Tempo (BPM)"
-        android:inputType="number"
-        android:padding="12dp"
-        android:layout_marginTop="14dp"
-        app:layout_constraintTop_toBottomOf="@id/etTechniqueTag"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+            <EditText
+                android:id="@+id/etInstrument"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:hint="Instrument (e.g. Guitar)"
+                android:padding="12dp"
+                android:layout_marginTop="14dp"
+                app:layout_constraintTop_toBottomOf="@id/etPatternName"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
 
-    <EditText
-        android:id="@+id/etSteps"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:hint="Steps, comma separated (e.g. 1,2,3,4)"
-        android:padding="12dp"
-        android:layout_marginTop="14dp"
-        app:layout_constraintTop_toBottomOf="@id/etTempo"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+            <EditText
+                android:id="@+id/etTechniqueTag"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:hint="Technique (e.g. Alternate Picking)"
+                android:padding="12dp"
+                android:layout_marginTop="14dp"
+                app:layout_constraintTop_toBottomOf="@id/etInstrument"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
 
-    <ProgressBar
-        android:id="@+id/progressBar"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:visibility="gone"
-        android:layout_marginTop="20dp"
-        app:layout_constraintTop_toBottomOf="@id/etSteps"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+            <EditText
+                android:id="@+id/etTempo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:hint="Tempo (BPM)"
+                android:inputType="number"
+                android:padding="12dp"
+                android:layout_marginTop="14dp"
+                app:layout_constraintTop_toBottomOf="@id/etTechniqueTag"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
 
-    <Button
-        android:id="@+id/btnSavePattern"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:text="Save Pattern"
-        android:layout_marginTop="20dp"
-        app:layout_constraintTop_toBottomOf="@id/progressBar"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+            <EditText
+                android:id="@+id/etSteps"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:hint="Steps, comma separated (e.g. 1,2,3,4)"
+                android:padding="12dp"
+                android:layout_marginTop="14dp"
+                app:layout_constraintTop_toBottomOf="@id/etTempo"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
 
-    <Button
-        android:id="@+id/btnViewPatterns"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:text="View My Patterns"
-        android:layout_marginTop="14dp"
-        app:layout_constraintTop_toBottomOf="@id/btnSavePattern"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+            <ProgressBar
+                android:id="@+id/progressBar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                android:layout_marginTop="20dp"
+                app:layout_constraintTop_toBottomOf="@id/etSteps"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+            <Button
+                android:id="@+id/btnSavePattern"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Save Pattern"
+                android:layout_marginTop="20dp"
+                app:layout_constraintTop_toBottomOf="@id/progressBar"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <Button
+                android:id="@+id/btnViewPatterns"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="View My Patterns"
+                android:layout_marginTop="14dp"
+                app:layout_constraintTop_toBottomOf="@id/btnSavePattern"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+
+    <include
+        android:id="@+id/bottomNav"
+        layout="@layout/bottom_nav_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+</LinearLayout>

@@ -1,54 +1,200 @@
 <?xml version="1.0" encoding="utf-8"?>
 
-<androidx.constraintlayout.widget.ConstraintLayout
+<LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:padding="24dp"
-    tools:context=".MainActivity">
+    android:orientation="vertical"
+    android:background="#F8F9FA">
 
-    <TextView
-        android:id="@+id/tvGreeting"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Welcome"
-        android:textSize="20sp"
-        android:textStyle="bold"
-        android:layout_marginTop="80dp"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"/>
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
 
-    <Button
-        android:id="@+id/btnStartMetronome"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:text="Start Metronome"
-        android:layout_marginTop="40dp"
-        app:layout_constraintTop_toBottomOf="@id/tvGreeting"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"/>
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="20dp"
+            tools:context=".MainActivity">
 
-    <Button
-        android:id="@+id/btnPatternBuilder"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:text="Pattern Builder"
-        android:layout_marginTop="14dp"
-        app:layout_constraintTop_toBottomOf="@id/btnStartMetronome"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"/>
+            <!-- Greeting -->
 
-    <Button
-        android:id="@+id/btnLogout"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:text="Logout"
-        android:layout_marginTop="14dp"
-        app:layout_constraintTop_toBottomOf="@id/btnPatternBuilder"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"/>
+            <TextView
+                android:id="@+id/tvGreeting"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hi, Aryan"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"/>
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+            <!-- Streak Card -->
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardStreak"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="4dp"
+                app:layout_constraintTop_toBottomOf="@id/tvGreeting"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Practice Streak"
+                        android:textStyle="bold"
+                        android:textSize="16sp"/>
+
+                    <TextView
+                        android:id="@+id/tvStreak"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="5 Days"
+                        android:textSize="28sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="6dp"/>
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Start Metronome -->
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnStartMetronome"
+                android:layout_width="0dp"
+                android:layout_height="64dp"
+                android:text="Start Metronome"
+                android:textSize="18sp"
+                android:layout_marginTop="24dp"
+                app:cornerRadius="16dp"
+                app:layout_constraintTop_toBottomOf="@id/cardStreak"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"/>
+
+            <!-- Section Title -->
+
+            <TextView
+                android:id="@+id/tvQuickActions"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Quick Actions"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:layout_marginTop="24dp"
+                app:layout_constraintTop_toBottomOf="@id/btnStartMetronome"
+                app:layout_constraintStart_toStartOf="parent"/>
+
+            <!-- Pattern Builder -->
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPatternBuilder"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Pattern Builder"
+                android:layout_marginTop="12dp"
+                app:cornerRadius="12dp"
+                app:layout_constraintTop_toBottomOf="@id/tvQuickActions"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"/>
+
+            <!-- Audio Player -->
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAudioPlayer"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Audio Player"
+                android:layout_marginTop="12dp"
+                app:cornerRadius="12dp"
+                app:layout_constraintTop_toBottomOf="@id/btnPatternBuilder"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"/>
+
+            <!-- Logbook -->
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnLogbook"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Practice Log"
+                android:layout_marginTop="12dp"
+                app:cornerRadius="12dp"
+                app:layout_constraintTop_toBottomOf="@id/btnAudioPlayer"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"/>
+
+            <!-- Recent Patterns -->
+
+            <TextView
+                android:id="@+id/tvRecentPatterns"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Recent Patterns"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:layout_marginTop="24dp"
+                app:layout_constraintTop_toBottomOf="@id/btnLogbook"
+                app:layout_constraintStart_toStartOf="parent"/>
+
+            <LinearLayout
+                android:id="@+id/recentPatternsContainer"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="10dp"
+                app:layout_constraintTop_toBottomOf="@id/tvRecentPatterns"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"/>
+
+            <TextView
+                android:id="@+id/tvRecentPatternsEmpty"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="No patterns yet — build one to see it here."
+                android:textSize="13sp"
+                android:textColor="@color/pc_gray"
+                android:visibility="gone"
+                android:layout_marginTop="10dp"
+                app:layout_constraintTop_toBottomOf="@id/tvRecentPatterns"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"/>
+
+            <!-- Logout -->
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnLogout"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Logout"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="12dp"
+                app:cornerRadius="12dp"
+                app:layout_constraintTop_toBottomOf="@id/recentPatternsContainer"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </ScrollView>
+
+    <include
+        android:id="@+id/bottomNav"
+        layout="@layout/bottom_nav_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+</LinearLayout>
