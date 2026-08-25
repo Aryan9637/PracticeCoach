@@ -1,0 +1,65 @@
+============================================================
+           AI USAGE DECLARATION
+============================================================
+
+Name:Aryan Shrestha	
+Student ID: 16201074
+Assignment: Project Final
+Date: 23-08-26
+
+------------------------------------------------------------
+1. AI TOOLS USED (check all that apply)
+------------------------------------------------------------
+[ ] None
+[ ] ChatGPT
+[ ] GitHub Copilot
+[ ] Google Gemini
+[YES] Claude
+[ ] Cursor
+[ ] Other: ________________
+
+------------------------------------------------------------
+2. PURPOSE OF AI USE (check all that apply)
+------------------------------------------------------------
+[Y ] Learning/understanding concepts
+[Y] Debugging my code
+[ ] Generating code snippets
+[Y] Writing text content
+[Y ] Design/styling ideas
+[ ] Image generation
+[ ] Other: ________________
+
+------------------------------------------------------------
+3. DESCRIPTION OF AI USE
+------------------------------------------------------------
+Briefly describe what you used AI for and how:
+
+Generating idea, finding relevenat projects, finding relevant tutorials, troubleshooting
+
+
+
+
+------------------------------------------------------------
+4. AI-ASSISTED SECTIONS
+------------------------------------------------------------
+List specific files/sections where AI helped significantly:
+
+File: AndroidManifest.xml  fragment Section: AudioPlayer section
+File: MainActivity.kt Section:  AudioPlayer section
+File: _________________ Section: _________________
+
+------------------------------------------------------------
+5. DECLARATION
+------------------------------------------------------------
+I declare that:
+- This disclosure is complete and accurate
+- I understand all code in my submission
+- I can explain and modify my work if asked
+- I take full responsibility for my submission
+
+Signature: _____________Aryan Shrestha__________
+Date: ___23-08-26________________________
+
+============================================================
+Save as: docs/AI_Declaration.txt
+============================================================
